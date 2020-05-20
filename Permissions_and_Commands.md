@@ -14,7 +14,7 @@ factions.ban<br>
 factions.kick<br>
 factions.claim<br>
 factions.unclaim<br>
-#### ADMIN PERMISSION DONT GIVE TO PLAYERS<br>
+#### ADMIN PERMISSION:<br>
 factions.admin.delete<br>
 
 ## Commands:<br>
@@ -34,5 +34,5 @@ factions.admin.delete<br>
 /f unban <player> - Unban player from your faction<br>
 /f claim - Claim land for your faction<br>
 /f unclaim - Unclaim land from your faction<br>
-#### ADMIN COMMAND<br>
+#### Admin Command:<br>
 /f delete <faction name> - Delete a faction<br>

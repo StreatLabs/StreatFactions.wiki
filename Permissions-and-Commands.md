@@ -3,7 +3,6 @@ factions.help<br>
 factions.create<br>
 factions.join<br>
 factions.leave<br>
-factions.who<br>
 factions.sethome<br>
 factions.home<br>
 factions.setwarp<br>
@@ -20,7 +19,6 @@ factions.admin.delete<br>
 ## Commands:<br>
 /f help - Commands/Help Menu<br>
 /f create <faction name> - Create a faction<br>
-/f who <faction name> - Show Faction information<br>
 /f join <faction name> Join a faction<br>
 /f leave - Leave your faction<br>
 /f sethome - Set factions home<br>
